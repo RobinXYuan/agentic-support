@@ -151,3 +151,17 @@ cd frontend && npm run dev
 - **无 MCP Server**：Tool Calling 使用 LangChain 内置 `BaseTool`
 - **会话级记忆**：LangGraph `InMemorySaver`，不跨会话/重启持久化
 - **Mock 数据**：订单、工单均为本地 Mock，无外部 API 集成
+
+## 截图
+
+### 对话界面
+
+![对话界面](docs/images/对话.png)
+
+### Admin — Agent 配置
+
+![Agent配置](docs/images/Admin-Agent配置.png)
+
+### Admin — 知识库配置
+
+![知识库配置](docs/images/Admin-知识库配置.png)
